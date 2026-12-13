@@ -1,4 +1,3 @@
- # FoodSaver React + TypeScript + Supabase 
  
 <div align="center">
 

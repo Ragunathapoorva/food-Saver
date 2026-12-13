@@ -4,7 +4,7 @@
 # FoodSaver
 
 
-**Rescue surplus food. Share hope.**
+**Joy and love double in food that is shared and eaten together:)**
 
 
 A community food-sharing platform that connects food donors with receivers, built with React, TypeScript and Supabase.

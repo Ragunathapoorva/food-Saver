@@ -1,4 +1,4 @@
- # FoodSaver — React + TypeScript + Supabase 
+ # FoodSaver React + TypeScript + Supabase 
  <img width="1436" height="672" alt="Screenshot 2026-12-13 135712" src="https://github.com/user-attachments/assets/f372cb25-ba3d-4d91-856a-61ee53b6a46b" />
 
 <img width="1908" height="891" alt="Screenshot 2026-12-12 222214" src="https://github.com/user-attachments/assets/a1a6df4c-c82a-43ce-ae86-47530322d2ae" />

@@ -159,7 +159,7 @@ erDiagram
 The `create_food_booking(listing, quantity)` RPC creates bookings on the server.
 
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) 18 or newer
@@ -250,12 +250,11 @@ Contributions, issues and feature requests are welcome.
 
 **Ragunath**
 - GitHub: [@RagunathApoorva](https://github.com/RagunathApoorva)
-- Portfolio: [ragunathapoorva.github.io/Ragunath-portfolio](https://ragunathapoorva.github.io/Ragunath-portfolio)
+- Portfolio: [https://ragunathsuresh-portfolio.vercel.app/](https://ragunathsuresh-portfolio.vercel.app/)
 
 ---
 
 <div align="center">
 
-Built with 💚 to reduce food waste and feed more people.
 
 </div>

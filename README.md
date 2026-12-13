@@ -1,4 +1,24 @@
  # FoodSaver React + TypeScript + Supabase 
+ 
+<div align="center">
+
+# FoodSaver
+
+
+**Rescue surplus food. Share hope.**
+
+
+A community food-sharing platform that connects food donors with receivers, built with React, TypeScript and Supabase.
+
+
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%7C%20Auth%20%7C%20RLS-3ECF8E?logo=supabase&logoColor=white)
+
+</div>
+
  <img width="1436" height="672" alt="Screenshot 2026-12-13 135712" src="https://github.com/user-attachments/assets/f372cb25-ba3d-4d91-856a-61ee53b6a46b" />
 
 <img width="1908" height="891" alt="Screenshot 2026-12-12 222214" src="https://github.com/user-attachments/assets/a1a6df4c-c82a-43ce-ae86-47530322d2ae" />
